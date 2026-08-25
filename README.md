@@ -1,6 +1,6 @@
 # Olá, eu sou o Lauro! 👋
 
-Estudo **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Esperança** e gosto de resolver problemas através do código, criar consultas eficientes e aprender novas tecnologias.
+atualmente estou cursando **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Esperança** e gosto de resolver problemas através do código, criar consultas eficientes e aprender novas tecnologias.
 
 ---
 
