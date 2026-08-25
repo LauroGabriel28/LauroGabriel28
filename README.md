@@ -8,7 +8,7 @@ Estudo **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Esperança*
 
 - 🎓 **Curso:** Análise e Desenvolvimento de Sistemas — IFPB (Campus Esperança)
 - 🚀 **Foco atual:** Aperfeiçoando conhecimentos em **Java**, **SQL** e modelagem de banco de dados
-- 🎯 **Objetivo:** Construir uma carreira sólida na área de desenvolvimento de software, criando aplicações eficientes e soluções de alto impacto
+
 
 ---
 
@@ -23,14 +23,6 @@ Estudo **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Esperança*
 
 ---
 
-### 📊 Minhas Estatísticas
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-AQUI&show_icons=true&theme=dracula&count_private=true" alt="Estatísticas no GitHub" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-AQUI&layout=compact&theme=dracula" alt="Linguagens mais usadas" height="150"/>
-</div>
-
----
 
 ### 🌐 Conecte-se comigo
 
