@@ -1,7 +1,6 @@
 # 👨‍💻 Lauro Gabriel
 
 * Sou estudante de Análise e Desenvolvimento de Sistemas no IFPB - Campus Esperança.
-* Focado em desenvolvimento backend, especialmente Java, SQL e modelagem de banco de dados.
 
 
 🤖 **Linguagens e Tecnologias**
